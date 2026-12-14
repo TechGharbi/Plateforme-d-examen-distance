@@ -1,0 +1,4 @@
+﻿Énoncé;A;B;C;D;Bonne;Points
+Quel port utilise HTTP par défaut ?;21;80;443;25;B;2
+TCP est un protocole ...;sans connexion;orienté connexion;;;B;3
+Que fait accept() sur un ServerSocket ?;Ferme le socket;Envoie des données;Attend une connexion;Lit un fichier;C;3
